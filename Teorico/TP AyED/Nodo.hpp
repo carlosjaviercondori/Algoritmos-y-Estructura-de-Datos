@@ -1,0 +1,5 @@
+#ifndef NODO_HPP_INCLUDED
+#define NODO_HPP_INCLUDED
+
+
+#endif // NODO_HPP_INCLUDED

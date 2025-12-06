@@ -1,0 +1,6 @@
+Listas:
+
+clases conformados por nodos que tienen un valor y un puntero que apunta al próximo nodo y así sucesivamente hasta que el ultimo puntero es nulo.
+
+_Estas listas se las llama enlazadas. Que se las define como un nodo que apuntan a otra lista enlazada mientras no sea una lista de un solo elemento.
+	

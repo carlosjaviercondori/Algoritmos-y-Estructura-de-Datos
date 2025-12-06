@@ -1,0 +1,34 @@
+Recursividad
+
+proceso que se define a si mismo 
+
+el factorial de un numero se puede escribir también como: 
+	n! = (n-1)! x n
+
+es decir:
+ 	n!{
+	   (n-1)! x n para todo n>0
+	   1  para todo n=0
+	  }
+_cualquier ciclo se puede hacer como una llamada recursiva
+
+EJEMPLO 2
+
+Caso Fibonacci:
+
+	fib(n) {
+		fib(n-1) + fib (n-2) para todo n>1
+		1 	para todo n=1
+		0 	para todo n=0
+	       }
+EJEMPLO 3
+
+Suponiendo que tenemos un vector, como encontraríamos un numero si esq esta dentro del vector?
+
+buscar(n)
+	{
+		false para todo long V[n] = 0
+		n==v[0] || buscar(n,V[1,...,n) para todo long(V) > 0
+	}
+
+		
